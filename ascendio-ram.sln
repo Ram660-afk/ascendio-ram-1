@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ascendio-ram", "ascendio-ram.csproj", "{D9038A56-3CBE-436F-B728-B5B484A1034B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D9038A56-3CBE-436F-B728-B5B484A1034B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9038A56-3CBE-436F-B728-B5B484A1034B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9038A56-3CBE-436F-B728-B5B484A1034B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9038A56-3CBE-436F-B728-B5B484A1034B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2E8CC291-81E1-4ADB-B330-417AFD98E277}
+	EndGlobalSection
+EndGlobal
